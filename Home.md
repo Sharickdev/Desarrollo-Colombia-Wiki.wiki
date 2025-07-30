@@ -1,5 +1,4 @@
 📂 Páginas principales
-⦁       [[Diagnóstico del Estado de Colombia, Empleo, Salud y Educación]]
 ⦁       [[Introducción]]
 ⦁	[[Empleo en Colombia]]
 ⦁	[[Salud en Colombia]]
