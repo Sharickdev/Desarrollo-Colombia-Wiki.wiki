@@ -5,6 +5,7 @@
 ⦁	[[Salud en Colombia]]
 ⦁	[[Educación en Colombia]]
 ⦁	[[Comparación con América Latina]]
+⦁       [[Conclusión primera parte]]
 ⦁	[[Análisis Crítico y Postura]]
 ⦁       [[Artículo de opinión]]
 ⦁	[[Referencias y Recursos]]
