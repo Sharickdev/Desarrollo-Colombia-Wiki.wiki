@@ -1,8 +1,11 @@
 📂 Páginas principales
+⦁       [[Diagnóstico del Estado de Colombia, Empleo, Salud y Educación]]
+⦁       [[Introducción]]
 ⦁	[[Empleo en Colombia]]
 ⦁	[[Salud en Colombia]]
 ⦁	[[Educación en Colombia]]
 ⦁	[[Comparación con América Latina]]
 ⦁	[[Análisis Crítico y Postura]]
+⦁       [[Artículo de opinión]]
 ⦁	[[Referencias y Recursos]]
 ⦁	[[Glosario]]
